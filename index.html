@@ -324,7 +324,7 @@ tr.smp-row td { background: #FFF6E5; font-weight: 700; color: #8A5A08; }
 
   <h1>西门子 FY27 全年+本季度考核看板</h1>
 
-  <div class="time">数据更新: 2026-12-31 08:49:43</div>
+  <div class="time">数据更新: 2026-12-31 09:55:13</div>
 
 </div>
 
@@ -386,16 +386,10 @@ tr.smp-row td { background: #FFF6E5; font-weight: 700; color: #8A5A08; }
   </div>
     <div class="bu-detail">
         <div class="bu-row">
-          <span class="bu-name">EP-I</span>
-          <span class="bu-track"><i style="width:30.2%"></i><span class="bu-target" style="left:25.0%"><em>25.0%</em></span></span>
-          <span class="bu-pct">30.2%</span>
-          <span class="bu-meta">完成 199 万</span>
-        </div>
-        <div class="bu-row">
-          <span class="bu-name">EP-E</span>
-          <span class="bu-track"><i style="width:18.5%"></i><span class="bu-target" style="left:25.0%"><em>25.0%</em></span></span>
-          <span class="bu-pct">18.5%</span>
-          <span class="bu-meta">完成 93 万</span>
+          <span class="bu-name">EP</span>
+          <span class="bu-track"><i style="width:25.2%"></i><span class="bu-target" style="left:25.0%"><em>25.0%</em></span></span>
+          <span class="bu-pct">25.2%</span>
+          <span class="bu-meta">完成 292 万</span>
         </div>
         <div class="bu-row xsx-row">
           <span class="bu-name">小三箱</span>
@@ -503,7 +497,7 @@ tr.smp-row td { background: #FFF6E5; font-weight: 700; color: #8A5A08; }
             </div>
           </div>
           <div class="q-bu">
-<div class="bu-row"><span class="bu-name">EP-I</span><span class="bu-rate rate-high">120.9%</span></div><div class="bu-row"><span class="bu-name">EP-E</span><span class="bu-rate rate-mid">74.2%</span></div>
+<div class="bu-row"><span class="bu-name">EP</span><span class="bu-rate rate-high">100.7%</span></div>
           </div>
         </div>
         <div class="q-card qc-ep" style="display:none">
@@ -516,7 +510,7 @@ tr.smp-row td { background: #FFF6E5; font-weight: 700; color: #8A5A08; }
             </div>
           </div>
           <div class="q-bu">
-<div class="bu-row"><span class="bu-name">EP-I</span><span class="bu-rate rate-low">0.0%</span></div><div class="bu-row"><span class="bu-name">EP-E</span><span class="bu-rate rate-low">0.0%</span></div>
+<div class="bu-row"><span class="bu-name">EP</span><span class="bu-rate rate-low">0.0%</span></div>
           </div>
         </div>
         <div class="q-card qc-ep" style="display:none">
@@ -529,7 +523,7 @@ tr.smp-row td { background: #FFF6E5; font-weight: 700; color: #8A5A08; }
             </div>
           </div>
           <div class="q-bu">
-<div class="bu-row"><span class="bu-name">EP-I</span><span class="bu-rate rate-low">0.0%</span></div><div class="bu-row"><span class="bu-name">EP-E</span><span class="bu-rate rate-low">0.0%</span></div>
+<div class="bu-row"><span class="bu-name">EP</span><span class="bu-rate rate-low">0.0%</span></div>
           </div>
         </div>
         <div class="q-card qc-ep" style="display:none">
@@ -542,7 +536,7 @@ tr.smp-row td { background: #FFF6E5; font-weight: 700; color: #8A5A08; }
             </div>
           </div>
           <div class="q-bu">
-<div class="bu-row"><span class="bu-name">EP-I</span><span class="bu-rate rate-low">0.0%</span></div><div class="bu-row"><span class="bu-name">EP-E</span><span class="bu-rate rate-low">0.0%</span></div>
+<div class="bu-row"><span class="bu-name">EP</span><span class="bu-rate rate-low">0.0%</span></div>
           </div>
         </div>
       </div>
@@ -754,17 +748,17 @@ tr.smp-row td { background: #FFF6E5; font-weight: 700; color: #8A5A08; }
 
 <script>
 
-const busLabels = ["FA", "GMC", "PA DCP", "PA AE", "EP-I", "EP-E"];
+const busLabels = ["FA", "GMC", "PA DCP", "PA AE", "EP"];
 
-const oohData = {"EP-I": 53355.53, "FA": 6426432.02, "GMC": 622874.28, "PA DCP": 0, "PA AE": 1439038.88, "EP-E": 0};
+const oohData = {"EP": 53355.53, "FA": 6426432.02, "GMC": 622874.28, "PA DCP": 0, "PA AE": 1439038.88};
 
-const toData = {"EP-I": 2039276.13, "FA": 122435227.71, "GMC": 28721435.66, "PA DCP": 5949425.24, "PA AE": 16881722.94, "EP-E": 929298.50};
+const toData = {"EP": 2968574.63, "FA": 122435227.71, "GMC": 28721435.66, "PA DCP": 5949425.24, "PA AE": 16881722.94};
 
-const targetData = {"EP-I": 1642000.00, "FA": 111785000.00, "GMC": 26927000.00, "PA DCP": 5717250.00, "PA AE": 5542000.00, "EP-E": 1252500.00};
+const targetData = {"EP": 2894500.00, "FA": 111785000.00, "GMC": 26927000.00, "PA DCP": 5717250.00, "PA AE": 5542000.00};
 
-const orData = {"EP-I": 2196329.82, "FA": 126172385.39, "GMC": 30593971.40, "PA DCP": 5375807.90, "PA AE": 22843511.00, "EP-E": 896238.29};
+const orData = {"EP": 3092568.11, "FA": 126172385.39, "GMC": 30593971.40, "PA DCP": 5375807.90, "PA AE": 22843511.00};
 
-const colors = ['#2ecc71','#e74c3c','#f39c12','#9b59b6','#3498db','#1abc9c'];
+const colors = ['#2ecc71','#e74c3c','#f39c12','#9b59b6','#3498db'];
 
 
 
@@ -798,7 +792,7 @@ function darken(c, amt) {
 
 const bigBus = ['FA', 'GMC', 'PA DCP', 'PA AE'];
 
-const smallBus = ['EP-I', 'EP-E'];
+const smallBus = ['EP'];
 
 const bigIdx = busLabels.map((b,i) => bigBus.includes(b) ? i : -1).filter(i => i >= 0);
 
